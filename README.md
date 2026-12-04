@@ -34,7 +34,7 @@ Scripts/     redact_nolima_outputs.py (removes NoLiMa text from saved outputs)
 | `07_kvpress_pyramid_adakv` | Results 6–7, Table IV, Fig. 4 | Llama-3.1-8B | NoLiMa, 320 placements |
 | `08_make_paper_figures` | All tables and figures | – | outputs of 01–07 |
 
-Notebooks 01–07 are the executed experiment runs. Notebook 08 recomputes every number reported in the paper from their outputs and compares them with the paper's numbers. Its saved output ends with **329/329 checks pass**. It also draws the paper's figures (`fig_memory.pdf`, `fig_budget.pdf`, `fig_decomp.pdf`).
+Notebooks 01–07 are the executed experiment runs. Notebook 08 recomputes every number reported in the paper from their outputs and compares them with the paper's numbers. Its saved output ends with **380/380 checks pass**. It also draws the paper's figures (`fig_memory.pdf`, `fig_budget.pdf`, `fig_decomp.pdf`).
 
 ## Re-running the experiments (Kaggle)
 
